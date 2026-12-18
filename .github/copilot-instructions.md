@@ -6,4 +6,4 @@
 - DI: `AddStangaNetLibGdpr`; pipeline: `UseStangaNetLibGdpr` / `UseStangaNetLibGdprRestrictions`.
 - Consumers must register persistence contracts (`IConsentRepository`, DSAR services, etc.).
 - Match existing naming, file-scoped namespaces, and EditorConfig / Roslyn conventions.
-- Tests use xUnit v3 + FluentAssertions; cover `net8.0`, `net9.0`, and `net10.0` when changing shared behavior.
+- Tests use xUnit v3 + FluentAssertions; cover `net10.0` and `net11.0` when changing shared behavior.
